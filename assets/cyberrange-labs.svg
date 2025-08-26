@@ -1,0 +1,6 @@
+<svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" fill="#27272a" rx="12"/>
+  <rect x="50" y="50" width="400" height="200" fill="#297fff" opacity="0.1" rx="8"/>
+  <text x="250" y="140" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="bold">CyberRange Labs</text>
+  <text x="250" y="165" text-anchor="middle" fill="#9f9fa9" font-family="Arial, sans-serif" font-size="14">Hands-on Training Environment</text>
+</svg>
